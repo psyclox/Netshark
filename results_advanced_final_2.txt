@@ -1,0 +1,24 @@
+ _   _      _       _                _    
+| \ | | ___| |_ ___| |__   __ _ _ __| | __
+|  \| |/ _ \ __/ __| '_ \ / _` | '__| |/ /
+| |\  |  __/ |_\__ \ | | | (_| | |  |   < 
+|_| \_|\___|\__|___/_| |_|\__,_|_|  |_|\_\
+                                          
+
+    Network Traffic Anomaly Detector v1.0
+    For Educational Use Only
+============================================================
+
+[*] Starting analysis on tests/advanced_traffic.pcap...
+[*] [22:13:59] Starting analysis on tests/advanced_traffic.pcap...
+[XXX] [22:14:06] ALERT: Payload Signature Detected: SQL Injection (UNION SELECT) (Src: 192.168.1.50 -> Dst: 192.168.1.10)
+[XXX] [22:14:06] ALERT: Payload Signature Detected: SQL Injection (OR 1=1) (Src: 192.168.1.50 -> Dst: 192.168.1.10)
+[XXX] [22:14:06] ALERT: Protocol Anomaly Detected: TCP NULL Scan (No flags set) (Src: 10.0.0.5 -> Dst: 192.168.1.1)
+[XXX] [22:14:06] ALERT: Protocol Anomaly Detected: TCP XMAS Scan (FIN+URG+PUSH) (Src: 10.0.0.5 -> Dst: 192.168.1.1)
+[XXX] [22:14:06] ALERT: TLS Anomaly: SSLv3 Client Hello detected (Deprecated/Vulnerable). Src: 192.168.1.66
+
+[*] Processed 1000 packets...
+[*] Processed 2000 packets...[XXX] [22:14:09] ALERT: Volumetric Anomaly (DDoS) Detected! Src: 192.168.1.200 | PPS: 1666.67
+[XXX] [22:14:09] ALERT: C2 Beaconing Detected! 192.168.1.99:20 -> 45.33.22.11:443 | Avg Interval: 1.99s | Jitter: 0.01
+
+[*] [22:14:09] Analysis complete. Total packets processed: 2526

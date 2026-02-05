@@ -1,0 +1,17 @@
+ _   _      _       _                _    
+| \ | | ___| |_ ___| |__   __ _ _ __| | __
+|  \| |/ _ \ __/ __| '_ \ / _` | '__| |/ /
+| |\  |  __/ |_\__ \ | | | (_| | |  |   < 
+|_| \_|\___|\__|___/_| |_|\__,_|_|  |_|\_\
+                                          
+
+    Network Traffic Anomaly Detector v1.0
+    For Educational Use Only
+============================================================
+
+[*] Starting analysis on tests/test_traffic.pcap...
+[*] [22:08:09] Starting analysis on tests/test_traffic.pcap...
+[XXX] [22:08:09] ALERT: Port Scanning Detected from 192.168.1.50: 16 SYN packets in 2s
+[!] [22:08:09] Suspicious activity detected from blacklisted IP: 1.2.3.4 -> 192.168.1.20
+
+[*] [22:08:09] Analysis complete. Total packets processed: 24
